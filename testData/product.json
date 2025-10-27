@@ -1,0 +1,17 @@
+{
+  "baseUrl": "https://www.tanotis.com/",
+  "expectedTitle": "Tanotis",
+  "category": "TV & Mobile",
+  "subcategory": "Headphones",
+  "sortOptions": [
+    {
+      "label": "Price, low to high",
+      "order": "asc"
+    },
+    {
+      "label": "Price, high to low",
+      "order": "desc"
+    }
+  ],
+  "productName": "Koss Portable Replacement Cushions"
+}
